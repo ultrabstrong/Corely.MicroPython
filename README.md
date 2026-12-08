@@ -1,4 +1,7 @@
 # Corely MicroPython
+
+**Moved to [Corely.Devices](https://github.com/ultrabstrong/Corely.Devices/tree/master/micropython)**, with its history and tags. This repository is archived and gets no more releases; 1.5.1 and later come from there.
+
 Asyncio building blocks for MicroPython devices: actions, LEDs, buttons, WiFi, Bluetooth, sensors, sleep and unattended running.
 
 ## Installation
